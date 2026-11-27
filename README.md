@@ -1,5 +1,3 @@
-# PostgreSQL-Practice
-Practice repository for PostgreSQL, DBeaver and Git
 PostgreSQL Practice
 Learning repository for:
 
